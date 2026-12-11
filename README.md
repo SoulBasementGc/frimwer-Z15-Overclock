@@ -33,6 +33,7 @@ We have no website. We share news, new projects and future releases only on YouT
 3. Turn the miner off, insert the card, then start it using the SD boot procedure for your control board. Do not cut power or remove the card during installation.
 4. Check `CHECK20/UPDATE.TXT` for `VERIFIED: rootfs readback`. If the log shows `STOP:`, investigate the reported cause before retrying. The backups in `CHECK20` may contain private data.
 5. Once installation is verified, turn off the miner, remove the card, and turn it back on. Pool and network settings are preserved; ZminerOC panel settings are reset. The miner starts in Factory mode after a power interruption. Read the guide and reapply the Overclock settings if needed.
+6. **Important Note:** When SD card installation is successful, two green and red lights will begin blinking simultaneously. At that moment, cut the power to the device, remove the SD card from the device, and restart it. If you have multiple devices, you must delete or move the `CHECK20` folder created after installation to outside the SD card so that the installation process can run on the next device. Otherwise, the installation will not proceed. Therefore, after each installation, the `CHECK20` folder on the SD card must be deleted
 
 
 ## فارسی
@@ -68,9 +69,6 @@ We have no website. We share news, new projects and future releases only on YouT
 **ملاحظة مهمة:** عندما يكون تثبيت بطاقة SD ناجحاً، ستبدأ الأضواء الخضراء والحمراء بالوميض في نفس الوقت. في تلك اللحظة، افصل الكهرباء عن الجهاز، أخرج بطاقة SD من الجهاز، ثم أعد تشغيله. إذا كان لديك أجهزة متعددة، يجب حتماً حذف أو نقل مجلد `CHECK20` المُنشأ بعد التثبيت خارج بطاقة SD حتى يتمكن التثبيت من الحدوث على الجهاز التالي. وإلا فلن يتم إجراء التثبيت مجدداً. لذلك، يجب حذف مجلد `CHECK20` على بطاقة SD بعد كل تثبيت.
 
 
-
-
-**Important Note:** When SD card installation is successful, two green and red lights will begin blinking simultaneously. At that moment, cut the power to the device, remove the SD card from the device, and restart it. If you have multiple devices, you must delete or move the `CHECK20` folder created after installation to outside the SD card so that the installation process can run on the next device. Otherwise, the installation will not proceed. Therefore, after each installation, the `CHECK20` folder on the SD card must be deleted
 
 Follow ZminerOC for installation tutorials, safe overclocking guides, new release reviews and official announcements.
 
