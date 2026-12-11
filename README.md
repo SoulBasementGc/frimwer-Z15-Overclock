@@ -1,3 +1,5 @@
+<img width="256" height="256" alt="zminer-logo" src="https://github.com/user-attachments/assets/033218cf-21a2-49e5-9c81-ed9d160e40cc" />
+
    ⚡ First Verified Firmware for Antminer Z15 420 KHS
    
    🔗 Download: [(https://github.com/SoulBasementGc/frimwer-Z15-Overclock/archive/refs/heads/main.zip)]
