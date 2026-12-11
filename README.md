@@ -78,6 +78,8 @@ https://www.youtube.com/ZminerOC
 https://t.me/ZMOCG
 https://www.instagram.com/ZMINEROC/
 
+
+
 Supporting Development
 The percentage-based contribution system is not fully implemented in this release, and its automatic function is not active. That said, if—after testing—you find the firmware correct and useful, and you wish to support continued development, you are welcome to send your support as a message to the development team. Any contribution, regardless of size, is genuinely valuable in advancing future releases. This support is entirely voluntary and places no restriction whatsoever on your use of the firmware.
 
