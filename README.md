@@ -1,3 +1,23 @@
+https://github.com/SoulBasementGc/frimwer-Z15-Overclock/archive/refs/heads/main.zip
+   ⚡ First Verified Firmware for Antminer Z15 420 KHS
+   
+   🔗 Download: [(https://github.com/SoulBasementGc/frimwer-Z15-Overclock/archive/refs/heads/main.zip)]
+   📖 Guide: [(https://github.com/SoulBasementGc/frimwer-Z15-Overclock)]
+   
+   ✅ Features:
+   - Overclock up to X% ?!!
+   - Reduced power consumption
+   - New GUI interface
+   - Improved stability
+   
+   ⚠️ Important Notes:
+   - Only for Z15 420KHS
+   - Backup required before installation
+   - 
+   ✅ Antminer Z15 Overclock 420KHS - First Official Firmware for This Device
+
+   #Antminer #Z15 #Overclock #Firmware #Mining
+
 Always start the miner in Factory mode first, then apply Overclock. The recommended frequency is 862 MHz with Auto +1% or Auto +2% voltage (depending on unit condition). Perform regular maintenance using high-quality thermal paste (12 W/m·K or higher). While firmware hashrate steps are tuned to minimize temperature rise and stabilize fluctuations on a stock PSU, a 2000W PSU is recommended for extra safety margin. Due to hardware voltage-sync limits, if OC does not engage accurately, switch back to Factory mode until normal hashrate appears, then re-apply OC. Hashrate gains vary by unit health and hardware revision.
 
 "Please do not push settings excessively just for a higher hashrate. While you have accepted the overclock terms and full responsibility rests with the user, keeping the unit stable is far better than risking hardware damage."
