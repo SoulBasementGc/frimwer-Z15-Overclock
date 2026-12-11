@@ -77,3 +77,13 @@ These channels are for updates only. They do not provide support, answer questio
 https://www.youtube.com/ZminerOC
 https://t.me/ZMOCG
 https://www.instagram.com/ZMINEROC/
+
+Supporting Development
+The percentage-based contribution system is not fully implemented in this release, and its automatic function is not active. That said, if—after testing—you find the firmware correct and useful, and you wish to support continued development, you are welcome to send your support as a message to the development team. Any contribution, regardless of size, is genuinely valuable in advancing future releases. This support is entirely voluntary and places no restriction whatsoever on your use of the firmware.
+
+پشتیبانی از توسعه
+سیستم درصد مشارکت در این نسخه بهطور کامل پیادهسازی نشده است و کارکرد خودکار آن فعال نیست. با این حال، اگر پس از آزمایش، فریمور را درست و مفید یافتید و مایل بودید از ادامهٔ توسعه حمایت کنید، میتوانید حمایت خود را بهصورت یک پیام به تیم توسعهدهنده ارسال کنید؛ هرگونه همراهی، فارغ از میزان آن، در پیشبرد نسخههای بعدی ارزشمند است. این حمایت کاملاً اختیاری است و هیچگونه محدودیتی در استفاده از فریمور ایجاد نمیکند.
+
+**دعم التطوير**
+لم يُنفَّذ نظام المساهمة بالنسبة المئوية بشكل كامل في هذا الإصدار، ووظيفته التلقائية غير مُفعَّلة. ومع ذلك، إذا وجدتَ — بعد الاختبار — أن الثابتة (الفرموير) صحيحة ومفيدة، ورغبتَ في دعم استمرار التطوير، فيمكنك إرسال دعمك في رسالة إلى فريق التطوير. وأي مساهمة، مهما كان حجمها، تُعدّ ذات قيمة حقيقية في تطوير الإصدارات القادمة. وهذا الدعم اختياري بالكامل، ولا يفرض أي قيد على استخدامك للثابتة.
+
