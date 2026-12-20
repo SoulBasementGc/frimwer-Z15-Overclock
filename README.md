@@ -1,4 +1,4 @@
-<img width="256" height="256" alt="zminer-logo" src="https://github.com/user-attachments/assets/033218cf-21a2-49e5-9c81-ed9d160e40cc" />
+﻿<img width="256" height="256" alt="zminer-logo" src="https://github.com/user-attachments/assets/033218cf-21a2-49e5-9c81-ed9d160e40cc" />
 
    ⚡ First Verified Firmware for Antminer Z15 420KloS
    
@@ -15,7 +15,7 @@
    ⚠️ Important Notes:
    - Only for Z15 420KloS
    - Backup required before installation
-   - 
+   - 2.5% OC · 0.5% Stock · ZEC
    ✅ Antminer Z15 Overclock 420KloS - First Official Firmware for This Device
 
    #Antminer #Z15 #Overclock #Firmware #Mining
