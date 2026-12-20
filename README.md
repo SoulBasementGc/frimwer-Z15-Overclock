@@ -16,6 +16,7 @@
    - Only for Z15 420KloS
    - Backup required before installation
    - 2.5% OC · 0.5% Stock · ZEC
+   
    ✅ Antminer Z15 Overclock 420KloS - First Official Firmware for This Device
 
    #Antminer #Z15 #Overclock #Firmware #Mining
@@ -78,7 +79,7 @@ These channels are for updates only. They do not provide support, answer questio
 
 https://www.youtube.com/ZminerOC
 https://t.me/ZMOCG
-https://www.instagram.com/ZMINEROC/
+https://www.instagram.com/ZMINER_OC/
 
 
 
