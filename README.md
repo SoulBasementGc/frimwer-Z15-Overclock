@@ -15,7 +15,8 @@
    ⚠️ Important Notes:
    - Only for Z15 420KloS
    - Backup required before installation
-   - 2.5% OC · 0.5% Stock · ZEC
+              ## 2.5% OC · 0.5% STOCK · ZEC
+              ## LAST VERSION SUPORT CONTROL BORDS C43 AND C55
    
    ✅ Antminer Z15 Overclock 420KloS - First Official Firmware for This Device
 
